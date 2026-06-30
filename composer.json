@@ -1,0 +1,21 @@
+{
+    "require": {
+        "symfony/framework-bundle": "^8.1",
+        "wwwision/dcb-eventstore": "^5.0",
+        "wwwision/dcb-eventstore-doctrine": "^6.1",
+        "wwwision/subscription-engine": "^1.3",
+        "wwwision/subscription-engine-doctrine": "^1.1",
+        "symfony/runtime": "^8.1",
+        "symfony/console": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "DScho\\Spike\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "symfony/runtime": true
+        }
+    }
+}
