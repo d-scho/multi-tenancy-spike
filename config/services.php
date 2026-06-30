@@ -13,4 +13,6 @@ return function (ContainerConfigurator $container) {
         ->autoconfigure()
         ->load('DScho\\Spike\\', '../src/')
     ;
+
+    $container->import('services/*.php');
 };
